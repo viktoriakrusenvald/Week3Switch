@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ib2b0Usm03bOweMIWf5khJ+R4jb7J6GmRZDH6QVX+b882Au1zYjIyrNM09aPWngxRUvLxctqporgNWaBXFm0fw==",
+  "success": true,
+  "projectFilePath": "/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/Week3Switch.csproj",
+  "expectedPackageFiles": [
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.31/microsoft.netcore.app.host.osx-arm64.6.0.31.nupkg.sha512",
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}

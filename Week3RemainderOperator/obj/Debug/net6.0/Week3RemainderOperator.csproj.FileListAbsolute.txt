@@ -1,0 +1,15 @@
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/bin/Debug/net6.0/Week3RemainderOperator
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/bin/Debug/net6.0/Week3RemainderOperator.deps.json
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/bin/Debug/net6.0/Week3RemainderOperator.runtimeconfig.json
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/bin/Debug/net6.0/Week3RemainderOperator.dll
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/bin/Debug/net6.0/Week3RemainderOperator.pdb
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/obj/Debug/net6.0/Week3RemainderOperator.csproj.AssemblyReference.cache
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/obj/Debug/net6.0/Week3RemainderOperator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/obj/Debug/net6.0/Week3RemainderOperator.AssemblyInfoInputs.cache
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/obj/Debug/net6.0/Week3RemainderOperator.AssemblyInfo.cs
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/obj/Debug/net6.0/Week3RemainderOperator.csproj.CoreCompileInputs.cache
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/obj/Debug/net6.0/Week3RemainderOperator.dll
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/obj/Debug/net6.0/refint/Week3RemainderOperator.dll
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/obj/Debug/net6.0/Week3RemainderOperator.pdb
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/obj/Debug/net6.0/Week3RemainderOperator.genruntimeconfig.cache
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3RemainderOperator/obj/Debug/net6.0/ref/Week3RemainderOperator.dll

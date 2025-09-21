@@ -1,0 +1,15 @@
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/bin/Debug/net6.0/Week3Switch
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/bin/Debug/net6.0/Week3Switch.deps.json
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/bin/Debug/net6.0/Week3Switch.runtimeconfig.json
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/bin/Debug/net6.0/Week3Switch.dll
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/bin/Debug/net6.0/Week3Switch.pdb
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/obj/Debug/net6.0/Week3Switch.csproj.AssemblyReference.cache
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/obj/Debug/net6.0/Week3Switch.GeneratedMSBuildEditorConfig.editorconfig
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/obj/Debug/net6.0/Week3Switch.AssemblyInfoInputs.cache
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/obj/Debug/net6.0/Week3Switch.AssemblyInfo.cs
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/obj/Debug/net6.0/Week3Switch.csproj.CoreCompileInputs.cache
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/obj/Debug/net6.0/Week3Switch.dll
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/obj/Debug/net6.0/refint/Week3Switch.dll
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/obj/Debug/net6.0/Week3Switch.pdb
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/obj/Debug/net6.0/Week3Switch.genruntimeconfig.cache
+/Users/viktoriakrusenvald/Projects/Week3Switch/Week3Switch/obj/Debug/net6.0/ref/Week3Switch.dll
